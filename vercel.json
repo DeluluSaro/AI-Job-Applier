@@ -1,0 +1,11 @@
+{
+  "functions": {
+    "api/inngest/index.ts": {
+      "maxDuration": 300
+    }
+  },
+  "env": {
+    "INNGEST_EVENT_KEY": "@inngest_event_key",
+    "INNGEST_SIGNING_KEY": "@inngest_signing_key"
+  }
+}
